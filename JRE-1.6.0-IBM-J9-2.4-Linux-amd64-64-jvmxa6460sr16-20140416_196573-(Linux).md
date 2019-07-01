@@ -1,0 +1,279 @@
+```
+=================
+System properties
+-----------------
+	com.ibm.cpu.endian=little
+	com.ibm.jcl.checkClassPath=
+	com.ibm.oti.configuration=scar
+	com.ibm.oti.jcl.build=20140416_196573
+	com.ibm.oti.shared.enabled=false
+	com.ibm.oti.vm.bootstrap.library.path=/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/amd64/default:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/amd64
+	com.ibm.oti.vm.library.version=24
+	com.ibm.util.extralibs.properties=
+	com.ibm.vm.bitmode=64
+	file.encoding=UTF-8
+	file.separator=/
+	ibm.signalhandling.rs=false
+	ibm.signalhandling.sigchain=true
+	ibm.signalhandling.sigint=true
+	ibm.system.encoding=UTF-8
+	java.assistive=ON
+	java.awt.fonts=
+	java.awt.graphicsenv=sun.awt.X11GraphicsEnvironment
+	java.awt.printerjob=sun.print.PSPrinterJob
+	java.class.path=JSESSLTest-0.0.3-SNAPSHOT.jar
+	java.class.version=50.0
+	java.compiler=j9jit24
+	java.endorsed.dirs=/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/endorsed
+	java.ext.dirs=/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ext
+	java.fullversion=JRE 1.6.0 IBM J9 2.4 Linux amd64-64 jvmxa6460sr16-20140416_196573 (JIT enabled, AOT enabled)
+J9VM - 20140416_196573
+JIT  - r9_20130920_46510ifx5
+GC   - GA24_Java6_SR16_20140416_1614_B196573
+	java.home=/opt/IBMJ9/ibm-java-x86_64-60/jre
+	java.io.tmpdir=/tmp
+	java.jcl.version=20140406_01
+	java.library.path=/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/amd64/default:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/amd64:/usr/lib
+	java.runtime.name=Java(TM) SE Runtime Environment
+	java.runtime.version=pxa6460sr16-20140418_01 (SR16)
+	java.specification.name=Java Platform API Specification
+	java.specification.vendor=Sun Microsystems Inc.
+	java.specification.version=1.6
+	java.util.prefs.PreferencesFactory=java.util.prefs.FileSystemPreferencesFactory
+	java.vendor=IBM Corporation
+	java.vendor.url=http://www.ibm.com/
+	java.version=1.6.0
+	java.vm.info=JRE 1.6.0 IBM J9 2.4 Linux amd64-64 jvmxa6460sr16-20140416_196573 (JIT enabled, AOT enabled)
+J9VM - 20140416_196573
+JIT  - r9_20130920_46510ifx5
+GC   - GA24_Java6_SR16_20140416_1614_B196573
+	java.vm.name=IBM J9 VM
+	java.vm.specification.name=Java Virtual Machine Specification
+	java.vm.specification.vendor=Sun Microsystems Inc.
+	java.vm.specification.version=1.0
+	java.vm.vendor=IBM Corporation
+	java.vm.version=2.4
+	jxe.current.romimage.version=15
+	jxe.lowest.romimage.version=15
+	line.separator=
+
+	os.arch=amd64
+	os.encoding=UTF-8
+	os.name=Linux
+	os.version=4.18.0-24-generic
+	path.separator=:
+	sun.arch.data.model=64
+	sun.boot.class.path=/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/amd64/default/jclSC160/vm.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/annotation.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/beans.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/java.util.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/jndi.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/logging.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/security.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/sql.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmorb.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmorbapi.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmcfw.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/rt.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/charsets.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/resources.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmpkcs.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmcertpathfw.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmjgssfw.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmjssefw.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmsaslfw.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmjcefw.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmjgssprovider.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmjsseprovider2.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/ibmcertpathprovider.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/management-agent.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/xml.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/jlm.jar:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/javascript.jar
+	sun.boot.library.path=/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/amd64/default:/opt/IBMJ9/ibm-java-x86_64-60/jre/lib/amd64
+	sun.cpu.endian=little
+	sun.io.unicode.encoding=UnicodeLittle
+	sun.java.command=JSESSLTest-0.0.3-SNAPSHOT.jar
+	sun.java.launcher=SUN_STANDARD
+	sun.java.launcher.pid=18874
+	sun.java2d.fontpath=
+	sun.jnu.encoding=UTF-8
+
+===================
+Supported protocols
+-------------------
+	SSL: true
+	SSLv2: false
+	SSLv3: true
+	TLS: true
+	TLSv1: true
+	TLSv1.1: true
+	TLSv1.2: true
+	TLSv1.3: false
+
+=================
+Client Algorithms
+-----------------
+Default:
+	SSL_DHE_DSS_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA
+	SSL_DHE_DSS_WITH_AES_128_CBC_SHA
+	SSL_DHE_DSS_WITH_DES_CBC_SHA
+	SSL_DHE_DSS_WITH_RC4_128_SHA
+	SSL_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_DHE_RSA_WITH_AES_128_CBC_SHA
+	SSL_DHE_RSA_WITH_DES_CBC_SHA
+	SSL_RSA_EXPORT_WITH_DES40_CBC_SHA
+	SSL_RSA_EXPORT_WITH_RC4_40_MD5
+	SSL_RSA_FIPS_WITH_3DES_EDE_CBC_SHA
+	SSL_RSA_FIPS_WITH_DES_CBC_SHA
+	SSL_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_RSA_WITH_AES_128_CBC_SHA
+	SSL_RSA_WITH_DES_CBC_SHA
+	SSL_RSA_WITH_RC4_128_MD5
+	SSL_RSA_WITH_RC4_128_SHA
+Supported:
+	SSL_DHE_DSS_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA
+	SSL_DHE_DSS_WITH_AES_128_CBC_SHA
+	SSL_DHE_DSS_WITH_AES_128_CBC_SHA256
+	SSL_DHE_DSS_WITH_AES_128_GCM_SHA256
+	SSL_DHE_DSS_WITH_DES_CBC_SHA
+	SSL_DHE_DSS_WITH_RC4_128_SHA
+	SSL_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_DHE_RSA_WITH_AES_128_CBC_SHA
+	SSL_DHE_RSA_WITH_AES_128_CBC_SHA256
+	SSL_DHE_RSA_WITH_AES_128_GCM_SHA256
+	SSL_DHE_RSA_WITH_DES_CBC_SHA
+	SSL_DH_anon_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DH_anon_EXPORT_WITH_RC4_40_MD5
+	SSL_DH_anon_WITH_3DES_EDE_CBC_SHA
+	SSL_DH_anon_WITH_AES_128_CBC_SHA
+	SSL_DH_anon_WITH_AES_128_CBC_SHA256
+	SSL_DH_anon_WITH_DES_CBC_SHA
+	SSL_DH_anon_WITH_RC4_128_MD5
+	SSL_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDHE_ECDSA_WITH_AES_128_CBC_SHA
+	SSL_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256
+	SSL_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
+	SSL_ECDHE_ECDSA_WITH_NULL_SHA
+	SSL_ECDHE_ECDSA_WITH_RC4_128_SHA
+	SSL_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDHE_RSA_WITH_AES_128_CBC_SHA
+	SSL_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+	SSL_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+	SSL_ECDHE_RSA_WITH_NULL_SHA
+	SSL_ECDHE_RSA_WITH_RC4_128_SHA
+	SSL_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDH_ECDSA_WITH_AES_128_CBC_SHA
+	SSL_ECDH_ECDSA_WITH_AES_128_CBC_SHA256
+	SSL_ECDH_ECDSA_WITH_AES_128_GCM_SHA256
+	SSL_ECDH_ECDSA_WITH_NULL_SHA
+	SSL_ECDH_ECDSA_WITH_RC4_128_SHA
+	SSL_ECDH_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDH_RSA_WITH_AES_128_CBC_SHA
+	SSL_ECDH_RSA_WITH_AES_128_CBC_SHA256
+	SSL_ECDH_RSA_WITH_AES_128_GCM_SHA256
+	SSL_ECDH_RSA_WITH_NULL_SHA
+	SSL_ECDH_RSA_WITH_RC4_128_SHA
+	SSL_ECDH_anon_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDH_anon_WITH_AES_128_CBC_SHA
+	SSL_ECDH_anon_WITH_NULL_SHA
+	SSL_ECDH_anon_WITH_RC4_128_SHA
+	SSL_KRB5_EXPORT_WITH_DES_CBC_40_MD5
+	SSL_KRB5_EXPORT_WITH_DES_CBC_40_SHA
+	SSL_KRB5_EXPORT_WITH_RC4_40_MD5
+	SSL_KRB5_EXPORT_WITH_RC4_40_SHA
+	SSL_KRB5_WITH_3DES_EDE_CBC_MD5
+	SSL_KRB5_WITH_3DES_EDE_CBC_SHA
+	SSL_KRB5_WITH_DES_CBC_MD5
+	SSL_KRB5_WITH_DES_CBC_SHA
+	SSL_KRB5_WITH_RC4_128_MD5
+	SSL_KRB5_WITH_RC4_128_SHA
+	SSL_RSA_EXPORT_WITH_DES40_CBC_SHA
+	SSL_RSA_EXPORT_WITH_RC4_40_MD5
+	SSL_RSA_FIPS_WITH_3DES_EDE_CBC_SHA
+	SSL_RSA_FIPS_WITH_DES_CBC_SHA
+	SSL_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_RSA_WITH_AES_128_CBC_SHA
+	SSL_RSA_WITH_AES_128_CBC_SHA256
+	SSL_RSA_WITH_AES_128_GCM_SHA256
+	SSL_RSA_WITH_DES_CBC_SHA
+	SSL_RSA_WITH_NULL_MD5
+	SSL_RSA_WITH_NULL_SHA
+	SSL_RSA_WITH_NULL_SHA256
+	SSL_RSA_WITH_RC4_128_MD5
+	SSL_RSA_WITH_RC4_128_SHA
+
+=================
+Server Algorithms
+-----------------
+Default:
+	SSL_DHE_DSS_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA
+	SSL_DHE_DSS_WITH_AES_128_CBC_SHA
+	SSL_DHE_DSS_WITH_DES_CBC_SHA
+	SSL_DHE_DSS_WITH_RC4_128_SHA
+	SSL_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_DHE_RSA_WITH_AES_128_CBC_SHA
+	SSL_DHE_RSA_WITH_DES_CBC_SHA
+	SSL_RSA_EXPORT_WITH_DES40_CBC_SHA
+	SSL_RSA_EXPORT_WITH_RC4_40_MD5
+	SSL_RSA_FIPS_WITH_3DES_EDE_CBC_SHA
+	SSL_RSA_FIPS_WITH_DES_CBC_SHA
+	SSL_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_RSA_WITH_AES_128_CBC_SHA
+	SSL_RSA_WITH_DES_CBC_SHA
+	SSL_RSA_WITH_RC4_128_MD5
+	SSL_RSA_WITH_RC4_128_SHA
+Supported:
+	SSL_DHE_DSS_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA
+	SSL_DHE_DSS_WITH_AES_128_CBC_SHA
+	SSL_DHE_DSS_WITH_AES_128_CBC_SHA256
+	SSL_DHE_DSS_WITH_AES_128_GCM_SHA256
+	SSL_DHE_DSS_WITH_DES_CBC_SHA
+	SSL_DHE_DSS_WITH_RC4_128_SHA
+	SSL_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_DHE_RSA_WITH_AES_128_CBC_SHA
+	SSL_DHE_RSA_WITH_AES_128_CBC_SHA256
+	SSL_DHE_RSA_WITH_AES_128_GCM_SHA256
+	SSL_DHE_RSA_WITH_DES_CBC_SHA
+	SSL_DH_anon_EXPORT_WITH_DES40_CBC_SHA
+	SSL_DH_anon_EXPORT_WITH_RC4_40_MD5
+	SSL_DH_anon_WITH_3DES_EDE_CBC_SHA
+	SSL_DH_anon_WITH_AES_128_CBC_SHA
+	SSL_DH_anon_WITH_AES_128_CBC_SHA256
+	SSL_DH_anon_WITH_DES_CBC_SHA
+	SSL_DH_anon_WITH_RC4_128_MD5
+	SSL_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDHE_ECDSA_WITH_AES_128_CBC_SHA
+	SSL_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256
+	SSL_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
+	SSL_ECDHE_ECDSA_WITH_NULL_SHA
+	SSL_ECDHE_ECDSA_WITH_RC4_128_SHA
+	SSL_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDHE_RSA_WITH_AES_128_CBC_SHA
+	SSL_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+	SSL_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+	SSL_ECDHE_RSA_WITH_NULL_SHA
+	SSL_ECDHE_RSA_WITH_RC4_128_SHA
+	SSL_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDH_ECDSA_WITH_AES_128_CBC_SHA
+	SSL_ECDH_ECDSA_WITH_AES_128_CBC_SHA256
+	SSL_ECDH_ECDSA_WITH_AES_128_GCM_SHA256
+	SSL_ECDH_ECDSA_WITH_NULL_SHA
+	SSL_ECDH_ECDSA_WITH_RC4_128_SHA
+	SSL_ECDH_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDH_RSA_WITH_AES_128_CBC_SHA
+	SSL_ECDH_RSA_WITH_AES_128_CBC_SHA256
+	SSL_ECDH_RSA_WITH_AES_128_GCM_SHA256
+	SSL_ECDH_RSA_WITH_NULL_SHA
+	SSL_ECDH_RSA_WITH_RC4_128_SHA
+	SSL_ECDH_anon_WITH_3DES_EDE_CBC_SHA
+	SSL_ECDH_anon_WITH_AES_128_CBC_SHA
+	SSL_ECDH_anon_WITH_NULL_SHA
+	SSL_ECDH_anon_WITH_RC4_128_SHA
+	SSL_KRB5_EXPORT_WITH_DES_CBC_40_MD5
+	SSL_KRB5_EXPORT_WITH_DES_CBC_40_SHA
+	SSL_KRB5_EXPORT_WITH_RC4_40_MD5
+	SSL_KRB5_EXPORT_WITH_RC4_40_SHA
+	SSL_KRB5_WITH_3DES_EDE_CBC_MD5
+	SSL_KRB5_WITH_3DES_EDE_CBC_SHA
+	SSL_KRB5_WITH_DES_CBC_MD5
+	SSL_KRB5_WITH_DES_CBC_SHA
+	SSL_KRB5_WITH_RC4_128_MD5
+	SSL_KRB5_WITH_RC4_128_SHA
+	SSL_RSA_EXPORT_WITH_DES40_CBC_SHA
+	SSL_RSA_EXPORT_WITH_RC4_40_MD5
+	SSL_RSA_FIPS_WITH_3DES_EDE_CBC_SHA
+	SSL_RSA_FIPS_WITH_DES_CBC_SHA
+	SSL_RSA_WITH_3DES_EDE_CBC_SHA
+	SSL_RSA_WITH_AES_128_CBC_SHA
+	SSL_RSA_WITH_AES_128_CBC_SHA256
+	SSL_RSA_WITH_AES_128_GCM_SHA256
+	SSL_RSA_WITH_DES_CBC_SHA
+	SSL_RSA_WITH_NULL_MD5
+	SSL_RSA_WITH_NULL_SHA
+	SSL_RSA_WITH_NULL_SHA256
+	SSL_RSA_WITH_RC4_128_MD5
+	SSL_RSA_WITH_RC4_128_SHA
+```
