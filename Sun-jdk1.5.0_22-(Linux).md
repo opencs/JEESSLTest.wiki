@@ -46,12 +46,6 @@ System properties
 	sun.jnu.encoding=UTF-8
 	sun.management.compiler=HotSpot 64-Bit Server Compiler
 	sun.os.patch.level=unknown
-	user.country=BR
-	user.dir=/home/fchino/opencs/JEESSLTest/JEESSLTest/JSESSLTest/target
-	user.home=/home/fchino
-	user.language=pt
-	user.name=fchino
-	user.timezone=
 
 ===================
 Supported protocols
